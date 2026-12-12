@@ -3,6 +3,7 @@
     <id>com.geekbench.Geekbench6</id>
     <name>Geekbench 6</name>
     <summary>Cross-platform system benchmark</summary>
+    <summary xml:lang="pl">Wieloplatformowy test wydajności systemu</summary>
     <summary xml:lang="de">Plattformübergreifender Systembenchmark</summary>
     <developer_name>Primate Labs Inc.</developer_name>
     <url type="homepage">https://www.geekbench.com/</url>
@@ -14,10 +15,12 @@
         How will your mobile device or desktop computer perform when push comes to crunch? How will it compare to the newest devices on the market?
         Find out today with Geekbench 6.
         </p>
+        <p xml:lang="pl">Geekbench 6 to wieloplatformowy test porównawczy, który mierzy wydajność Twojego systemu jednym kliknięciem. Jak spisze się Twoje urządzenie mobilne lub komputer stacjonarny, gdy przyjdzie co do czego? Jak wypadnie na tle najnowszych urządzeń na rynku? Sprawdź to już dziś z Geekbench 6.</p>
         <p xml:lang="de">Geekbench 6 ist ein plattformübergreifender Benchmark, der die Leistung Ihres Systems auf Knopfdruck misst. Wie schlägt sich Ihr Mobilgerät oder Desktopcomputer unter Last? Wie schneidet es im Vergleich zu den neuesten Geräten auf dem Markt ab? Finden Sie es mit Geekbench 6 heraus.</p>
         <p>
         Needs to be run on the command line.
         </p>
+    <p xml:lang="pl">Program należy uruchomić w konsoli.</p>
     <p xml:lang="de">Geekbench 6 muss über die Befehlszeile ausgeführt werden.</p>
     </description>
     <icon type="stock">com.geekbench.Geekbench6</icon>
@@ -25,6 +28,7 @@
     <screenshots>
         <screenshot type="default">
             <caption>Running the benchmark</caption>
+            <caption xml:lang="pl">Geekbench 6 uruchomiony w konsoli</caption>
             <caption xml:lang="de">Benchmark läuft</caption>
             <image type="source">https://raw.githubusercontent.com/flathub/com.geekbench.Geekbench6/1bf8a67509da0e98aacbf53b3642cf68e81ede01/screenshot1.png</image>
         </screenshot>
