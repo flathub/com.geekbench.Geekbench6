@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <component type="console-application">
     <id>com.geekbench.Geekbench6</id>
-    <name>Geekbench 6</name>
+    <name translate="no">Geekbench 6</name>
     <summary>Cross-platform system benchmark</summary>
     <summary xml:lang="pl">Wieloplatformowy test wydajności systemu</summary>
     <summary xml:lang="de">Plattformübergreifender Systembenchmark</summary>
-    <developer_name>Primate Labs Inc.</developer_name>
+    <developer_name translate="no">Primate Labs Inc.</developer_name>
     <url type="homepage">https://www.geekbench.com/</url>
     <metadata_license>CC0-1.0</metadata_license>
     <project_license>LicenseRef-proprietary=https://www.primatelabs.com/legal/eula-v6.html</project_license>
